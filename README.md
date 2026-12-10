@@ -1,58 +1,59 @@
-Information Security Risk Assessment – PayBridge Technologies Ltd.
+# Information Security Risk Assessment – PayBridge Technologies Ltd.
 
-1. Project Overview
+## 1. Project Overview
 
-This project demonstrates the application of Governance, Risk and Compliance (GRC) principles through an information security risk assessment of PayBridge Technologies Ltd., a fictional Nigerian fintech organisation.
+This project demonstrates the application of Governance, Risk and Compliance (GRC) principles through an information security risk assessment of **PayBridge Technologies Ltd.**, a fictional Nigerian fintech organisation.
 
 PayBridge provides digital payment services, mobile wallets, electronic fund transfers and merchant payment solutions.
 
 The assessment identifies five critical information assets, evaluates potential threats and vulnerabilities, analyses associated risks and recommends appropriate security controls and treatment actions.
 
-2. Project Objectives
+The project demonstrates a structured approach to identifying, evaluating and managing information security risks within a fintech environment.
 
-Identify critical organisational information assets.
+## 2. Project Objectives
 
-Identify potential threats and vulnerabilities affecting the assets.
+The main objectives of this assessment are to:
 
-Assess information security risks using likelihood and impact ratings.
+- Identify critical organisational information assets.
+- Identify potential threats and vulnerabilities affecting the assets.
+- Assess information security risks using likelihood and impact ratings.
+- Evaluate risks based on Confidentiality, Integrity and Availability (CIA).
+- Recommend suitable risk treatment strategies and security controls.
 
-Evaluate risks based on Confidentiality, Integrity and Availability (CIA).
-
-Recommend suitable risk treatment strategies and security controls.
-
-3. Assessment Scope
+## 3. Assessment Scope
 
 The assessment covers five information assets supporting customer onboarding, wallet operations, transaction processing and workforce access.
 
 One risk scenario was assessed for each information asset, resulting in five documented risk scenarios.
 
-4. Assessment Methodology
+The assessment focuses on:
+
+- Information asset identification.
+- Threat and vulnerability assessment.
+- Existing control identification.
+- Risk analysis and evaluation.
+- Risk treatment recommendations.
+
+## 4. Assessment Methodology
 
 The assessment follows a structured risk assessment process:
 
-Information asset identification.
+1. Information asset identification.
+2. Threat identification.
+3. Vulnerability identification.
+4. Existing control identification.
+5. Likelihood assessment.
+6. CIA impact assessment.
+7. Risk scoring and classification.
+8. Risk treatment recommendations.
 
-Threat identification.
+### Risk Scoring Formula
 
-Vulnerability identification.
-
-Existing control identification.
-
-Likelihood assessment.
-
-CIA impact assessment.
-
-Risk scoring and classification.
-
-Risk treatment recommendations.
-
-Risk Scoring Formula
-
-Risk Score = Likelihood × Impact
+**Risk Score = Likelihood × Impact**
 
 Impact is determined using the highest rating among Confidentiality, Integrity and Availability.
 
-Risk Classification
+### Risk Classification
 
 | Risk Score | Risk Level |
 |---|---|
@@ -60,7 +61,7 @@ Risk Classification
 | 10–17 | Medium |
 | 18–25 | High |
 
-5. Risk Assessment Summary
+## 5. Risk Assessment Summary
 
 Five risk scenarios were identified and assessed.
 
@@ -72,62 +73,68 @@ Five risk scenarios were identified and assessed.
 | R-007 | Payment Processing Infrastructure | 20 | High |
 | R-009 | Employee & Administrator Credentials | 16 | Medium |
 
-**Risk Distribution:** 3 High, 2 Medium, 0 Low.
+### Risk Distribution
 
-6. Risk Treatment
+| Risk Level | Number of Risks |
+|---|---:|
+| High | 3 |
+| Medium | 2 |
+| Low | 0 |
+| **Total** | **5** |
 
-The identified risks are assigned the Mitigate treatment strategy.
+**Assessment Result:** Three High risks and two Medium risks were identified. No Low risks were recorded.
+
+## 6. Risk Treatment
+
+All five identified risks have been assigned the **Mitigate** treatment strategy.
 
 Recommended security measures include:
 
-Multi-factor authentication (MFA).
+- Multi-factor authentication (MFA).
+- Role-based access control (RBAC).
+- Database permission restrictions.
+- Access logging and monitoring.
+- Transaction monitoring and reconciliation.
+- Denial-of-service protection.
+- Security awareness and phishing training.
 
-Role-based access control (RBAC).
+Each risk has an assigned owner, an operational role responsible for implementing the recommended controls and a proposed treatment timeline.
 
-Database permission restrictions.
+## 7. Project Deliverables
 
-Access logging and monitoring.
+The project includes the following documentation and supporting evidence:
 
-Transaction monitoring and reconciliation.
+1. Company Overview.
+2. Assessment Scope and Objectives.
+3. Risk Assessment Methodology.
+4. Information Asset Inventory.
+5. Threat and Vulnerability Assessment.
+6. Information Security Risk Register.
+7. Risk Treatment Plan.
+8. Assessment Findings and Recommendations.
+9. Supporting Risk Assessment Workbook.
 
-Denial-of-service protection.
+## 8. Important Notes and Limitations
 
-Security awareness and phishing training.
+- PayBridge Technologies Ltd. is a fictional organisation created for educational and professional portfolio purposes.
+- This is an illustrative baseline assessment, not an actual audit or independently verified security assessment.
+- Existing controls are scenario assumptions and have not been independently tested.
+- Proposed treatment timelines represent target dates rather than confirmed implementation.
+- Risk ratings and recommendations are based on the assumptions defined for this case study.
 
-7. Project Deliverables
+## 9. Skills Demonstrated
 
-Company profile and assessment scope.
+This project demonstrates practical understanding of:
 
-Risk assessment methodology.
+- Governance, Risk and Compliance (GRC).
+- Information Security Risk Assessment.
+- Asset Identification and Classification.
+- Threat and Vulnerability Assessment.
+- Risk Analysis and Evaluation.
+- Confidentiality, Integrity and Availability (CIA) Triad.
+- Risk Treatment and Security Controls.
+- Risk Documentation and Reporting.
 
-Information asset inventory.
+## 10. Project Purpose
 
-Threat and vulnerability assessment.
-
-Information security risk register.
-
-Risk treatment recommendations.
-
-8. Important Notes
-
-PayBridge Technologies Ltd. is a fictional organisation created for educational and professional portfolio purposes.
-
-This is an illustrative baseline assessment, not an actual audit or independently verified security assessment.
-
-Existing controls are scenario assumptions and have not been independently tested. Proposed treatment timelines represent target dates rather than confirmed implementation.
-
-9. Skills Demonstrated
-
-Governance, Risk and Compliance (GRC).
-
-Information Security Risk Assessment.
-
-Asset Identification and Classification.
-
-Threat and Vulnerability Assessment.
-
-Risk Analysis and Evaluation.
-
-CIA Triad.
-
-Risk Treatment and Security Controls.
+This project was developed as a cybersecurity and GRC portfolio exercise to demonstrate the ability to identify information security risks, assess their potential impact, document findings and recommend appropriate risk treatment measures within a fictional fintech environment.
