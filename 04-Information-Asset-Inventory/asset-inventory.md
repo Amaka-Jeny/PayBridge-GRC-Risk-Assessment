@@ -8,157 +8,98 @@ This inventory documents the five information assets identified for the PayBridg
 
 The inventory is based on the asset descriptions and classifications recorded in the original Excel Risk Register.
 
-2. Identified Information Assets
+ 2. Identified Information Assets
 
-Asset ID
+| Asset ID | Information Asset | Asset Type |
+|---|---|---|
+| AST-001 | Customer Personal & KYC Data | Information |
+| AST-002 | Transaction Records Database | Database |
+| AST-003 | Mobile Wallet Application | Software |
+| AST-004 | Payment Processing Infrastructure | Hardware / Infrastructure |
+| AST-005 | Employee & Administrator Credentials | Information |
 
-Information Asset
+ 3. Asset Descriptions and Business Importance
 
-Asset Type
+ AST-001: Customer Personal & KYC Data
 
-AST-001
+**Asset Type:** Information
 
-Customer Personal & KYC Data
-
-Information
-
-AST-002
-
-Transaction Records Database
-
-Database
-
-AST-003
-
-Mobile Wallet Application
-
-Software
-
-AST-004
-
-Payment Processing Infrastructure
-
-Hardware / Infrastructure
-
-AST-005
-
-Employee & Administrator Credentials
-
-Information
-
-3. Asset Descriptions and Business Importance
-
-AST-001: Customer Personal & KYC Data
-
-Asset Type: Information
-
-Description:
-
+**Description:**  
 Customer names, contact details, identification documents and other details collected during registration.
 
-Business Importance:
+**Business Importance:**  
+Supports customer onboarding and identity verification. Its protection helps prevent unauthorised disclosure and misuse of customer information.
 
-This information supports customer onboarding and identity verification. Its protection is important to prevent unauthorised disclosure and misuse of customer information.
+**Security Considerations:**
+- Confidentiality of personal information.
+- Appropriate staff access permissions.
+- Protection against unauthorised disclosure.
+- Regular access reviews.
 
-Security Considerations:
+ AST-002: Transaction Records Database
 
-Confidentiality of personal information.
+**Asset Type:** Database
 
-Appropriate staff access permissions.
-
-Protection against unauthorised disclosure.
-
-Regular access reviews.
-
-AST-002: Transaction Records Database
-
-Asset Type: Database
-
-Description:
-
+**Description:**  
 Records of transfers and merchant payments, including amounts, dates, references and payment status.
 
-Business Importance:
+**Business Importance:**  
+Supports financial record-keeping, transaction tracking and payment reconciliation.
 
-The database supports financial record-keeping, transaction tracking and payment reconciliation.
+**Security Considerations:**
+- Accuracy and integrity of transaction records.
+- Restricted database permissions.
+- Monitoring of database changes.
+- Reliable backups and reconciliation.
 
-Security Considerations:
+ AST-003: Mobile Wallet Application
 
-Accuracy and integrity of transaction records.
+**Asset Type:** Software
 
-Restricted database permissions.
-
-Monitoring of database changes.
-
-Reliable backups and reconciliation.
-
-AST-003: Mobile Wallet Application
-
-Asset Type: Software
-
-Description:
-
+**Description:**  
 The application customers use to check balances, send money, pay merchants and manage their accounts.
 
-Business Importance:
+**Business Importance:**  
+Provides customers with access to PayBridge's digital financial services and supports everyday payment activities.
 
-The application provides customers with access to PayBridge's digital financial services and supports everyday payment activities.
+**Security Considerations:**
+- Protection of customer accounts.
+- Secure authentication.
+- Transaction authorisation.
+- Monitoring of suspicious activities.
 
-Security Considerations:
+ AST-004: Payment Processing Infrastructure
 
-Protection of customer accounts.
+**Asset Type:** Hardware / Infrastructure
 
-Secure authentication.
-
-Transaction authorisation.
-
-Monitoring of suspicious activities.
-
-AST-004: Payment Processing Infrastructure
-
-Asset Type: Hardware / Infrastructure
-
-Description:
-
+**Description:**  
 Cloud servers, network devices and services that connect PayBridge to banks and payment partners.
 
-Business Importance:
+**Business Importance:**  
+Supports payment processing and connectivity with external financial service providers.
 
-This infrastructure supports payment processing and connectivity with external financial service providers.
+**Security Considerations:**
+- Availability of payment services.
+- Network security.
+- Protection against denial-of-service attacks.
+- Infrastructure monitoring and resilience.
 
-Security Considerations:
+ AST-005: Employee & Administrator Credentials
 
-Availability of payment services.
+**Asset Type:** Information
 
-Network security.
-
-Protection against denial-of-service attacks.
-
-Infrastructure monitoring and resilience.
-
-AST-005: Employee & Administrator Credentials
-
-Asset Type: Information
-
-Description:
-
+**Description:**  
 Staff and administrator accounts, passwords and permissions used to access company systems.
 
-Business Importance:
+**Business Importance:**  
+Provides employees and administrators with access to organisational systems and information.
 
-These credentials provide employees and administrators with access to organisational systems and information.
-
-Security Considerations:
-
-Strong authentication.
-
-Appropriate access privileges.
-
-Multi-factor authentication.
-
-Phishing awareness.
-
-Monitoring of account activity.
+**Security Considerations:**
+- Strong authentication.
+- Appropriate access privileges.
+- Multi-factor authentication.
+- Phishing awareness.
+- Monitoring of account activity.
 
 4. Importance of Asset Identification
 
