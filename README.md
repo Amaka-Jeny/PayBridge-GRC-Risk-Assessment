@@ -54,61 +54,25 @@ Impact is determined using the highest rating among Confidentiality, Integrity a
 
 Risk Classification
 
-Score
-
-Risk Level
-
-1–9
-
-Low
-
-10–17
-
-Medium
-
-18–25
-
-High
+| Risk Score | Risk Level |
+|---|---|
+| 1–9 | Low |
+| 10–17 | Medium |
+| 18–25 | High |
 
 5. Risk Assessment Summary
 
 Five risk scenarios were identified and assessed.
 
-Risk ID
+| Risk ID | Information Asset | Risk Score | Risk Level |
+|---|---|---:|---|
+| R-001 | Customer Personal & KYC Data | 20 | High |
+| R-003 | Transaction Records Database | 15 | Medium |
+| R-005 | Mobile Wallet Application | 20 | High |
+| R-007 | Payment Processing Infrastructure | 20 | High |
+| R-009 | Employee & Administrator Credentials | 16 | Medium |
 
-Information Asset
-
-Risk Level
-
-R-001
-
-Customer Personal & KYC Data
-
-High
-
-R-003
-
-Transaction Records Database
-
-Medium
-
-R-005
-
-Mobile Wallet Application
-
-High
-
-R-007
-
-Payment Processing Infrastructure
-
-High
-
-R-009
-
-Employee & Administrator Credentials
-
-Medium
+**Risk Distribution:** 3 High, 2 Medium, 0 Low.
 
 6. Risk Treatment
 
